@@ -1,4 +1,4 @@
-# Fluid and the Escalation of the Escaltion of the Escalation
+# 🧭 Fluid and the Escalation of the Escaltion of the Escalation
 
 In a Fluid audit contest, I submitted a finding involving a rebalance mechanism that could become blocked after certain local borrow states. At a high level, the issue was that pending accounting differences could accumulate in one part of the system, while the rebalance path responsible for synchronizing those differences with the liquidity layer could revert instead of completing the reconciliation.
 
